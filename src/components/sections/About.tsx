@@ -22,7 +22,7 @@ const About = () => {
             className="relative"
           >
             <img 
-              src="/src/assets/images/clinic_interior_1779017839810.png" 
+              src="/images/clinic_interior_1779017839810.png" 
               alt="Modern and clean interior of Maaz Pets Hospital in I-8 Markaz Islamabad" 
               referrerPolicy="no-referrer"
               className="rounded-[40px] shadow-lg w-full aspect-[4/5] object-cover"

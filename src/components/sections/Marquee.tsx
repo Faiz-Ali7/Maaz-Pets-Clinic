@@ -4,11 +4,11 @@ import Container from '../layout/Container';
 
 const Marquee = () => {
   const marqueeImages = [
-    "/src/assets/images/dog_running_park_1779017858478.png",
-    "/src/assets/images/cat_relaxing_home_1779017882747.png",
-    "/src/assets/images/hero_vet_pet_1779017816926.png",
-    "/src/assets/images/vet_team_interaction_1779017908736.png",
-    "/src/assets/images/puppy_recovery_1779017933108.png",
+    "/images/dog_running_park_1779017858478.png",
+    "/images/cat_relaxing_home_1779017882747.png",
+    "/images/hero_vet_pet_1779017816926.png",
+    "/images/vet_team_interaction_1779017908736.png",
+    "/images/puppy_recovery_1779017933108.png",
   ];
 
   return (

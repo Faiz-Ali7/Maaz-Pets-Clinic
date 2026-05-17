@@ -1,13 +1,12 @@
 import { motion } from 'motion/react';
 import Container from '../layout/Container';
 import SectionHeading from '../ui/SectionHeading';
-
 const Gallery = () => {
   const galleryImages = [
-    { src: "/src/assets/images/vet_team_interaction_1779017908736.png", alt: "Veterinary team interacting with a pet at Maaz Pets Hospital" },
-    { src: "/src/assets/images/puppy_recovery_1779017933108.png", alt: "Puppy recovering in a clean medical environment" },
-    { src: "/src/assets/images/clinic_interior_1779017839810.png", alt: "Modern diagnostic equipment and clinic interior" },
-    { src: "/src/assets/images/hero_vet_pet_1779017816926.png", alt: "Professional veterinarian providing compassionate care" },
+    { src: "/images/vet_team_interaction_1779017908736.png", alt: "Veterinary team interacting with a pet at Maaz Pets Hospital" },
+    { src: "/images/puppy_recovery_1779017933108.png", alt: "Puppy recovering in a clean medical environment" },
+    { src: "/images/clinic_interior_1779017839810.png", alt: "Modern diagnostic equipment and clinic interior" },
+    { src: "/images/hero_vet_pet_1779017816926.png", alt: "Professional veterinarian providing compassionate care" },
   ];
 
   return (

@@ -81,7 +81,7 @@ const Hero = () => {
         >
           <div className="absolute inset-0 bg-brand-sage/10 rounded-[60px] transform rotate-3 scale-105" />
           <img 
-            src="/src/assets/images/hero_vet_pet_1779017816926.png" 
+            src="/images/hero_vet_pet_1779017816926.png" 
             alt="Expert veterinarian holding a puppy at Maaz Pets Hospital Islamabad" 
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover rounded-[50px] relative z-10 shadow-2xl"
