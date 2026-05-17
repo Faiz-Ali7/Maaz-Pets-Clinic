@@ -1,0 +1,8 @@
+{
+  "name": "Maaz Pets Hospital",
+  "description": "A premium, compassionate veterinary hospital in I-8 Markaz, Islamabad, providing 24/7 emergency care and expert medical services for pets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
